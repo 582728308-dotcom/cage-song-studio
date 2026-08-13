@@ -1,0 +1,83 @@
+================================================================
+《笼中高歌》Suno 粘贴即用文件
+用法：打开 suno.com → Custom Mode → 把下面的两部分分别粘进
+      Style 框 和 Lyrics 框 → 点 Create
+================================================================
+
+------------------- 【Style 框】粘贴这段 -------------------
+Upbeat Mandarin pop / dance-pop, fast tempo 128 BPM, driving
+four-on-the-floor electronic kick, bright synth leads, punchy
+sub bass, energetic and anthemic. Urban nightlife atmosphere,
+emotional verse building to an explosive chant-like chorus.
+One rap verse (mid-tempo flow). Male lead vocal, raspy and
+passionate, with a warm male-female backing choir on the chorus.
+Bittersweet but defiant mood — catharsis through singing.
+2020s Chinese pop radio production, clean modern mix, big reverb
+on chorus. Exclude: ballad, slow, acoustic-only, lo-fi
+----------------------------------------------------------------
+
+------------------- 【Lyrics 框】粘贴这段 -------------------
+[Verse 1]
+霓虹晃在玻璃杯 倒映一张疲惫的脸
+末班地铁的风 灌进领口有点咸
+商场里消磨时光 怕一回家就看不见光
+你我皆凡人 把委屈调成静音 藏进心房
+
+[Pre-Chorus]
+白天是演员 夜里才敢卸妆
+这份恐惧 只能藏在心底 不声不响
+
+[Chorus]
+笼中高歌 把生活唱破
+房贷算什么 加班算什么 凡人偏要乐
+笼中高歌 唱到喉咙着火
+一刻不得闲 也要为自己 活那么一刻
+我们在牢笼里 唱最野的歌
+你并不缺乏勇气 只是还没听见 心里的我
+
+[Verse 2]
+火锅店那支麦 接过多少人崩溃的谎
+兄弟红着眼眶 说男子汉也能湿了眼眶
+当幸福来敲门 先敲你满身伤
+可大排档的灯 还亮着 等我们合唱
+
+[Pre-Chorus]
+白天是演员 夜里才敢卸妆
+这份恐惧 只能藏在心底 不声不响
+
+[Chorus]
+笼中高歌 把生活唱破
+房贷算什么 加班算什么 凡人偏要乐
+笼中高歌 唱到喉咙着火
+一刻不得闲 也要为自己 活那么一刻
+我们在牢笼里 唱最野的歌
+你并不缺乏勇气 只是还没听见 心里的我
+
+[Bridge]
+你说你困在 别人给的笼
+挣脱束缚的牢笼 先从松开手开始懂
+向北欧的风 借一点自由
+原来勇气 一直 在左手
+
+[Rap]
+二十岁怕没钱 三十怕平凡
+四十怕停下 一眼望到完
+镜头拉远 你我皆凡人 谁不是一边崩一边撑
+大排档 麦克风 把眼泪唱成星河
+这一首 写给困在笼里 还敢高歌的 我们
+
+[Chorus]
+笼中高歌 把生活唱破
+房贷算什么 加班算什么 凡人偏要乐
+笼中高歌 唱到喉咙着火
+一刻不得闲 也要为自己 活那么一刻
+我们在牢笼里 唱最野的歌
+你并不缺乏勇气 只是还没听见 心里的我
+
+[Outro]
+当幸福来敲门 我们正唱着
+凡人破笼 不必 等 天 亮
+----------------------------------------------------------------
+
+【提示】生成 3-5 版挑最好的，用 Extend 接长 promising 的段落；
+风格若漂移，延长时重述 "upbeat Mandarin pop 128 BPM" 锚定。
